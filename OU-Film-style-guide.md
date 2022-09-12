@@ -45,4 +45,4 @@ Purdue University's [Online Writing Lab](https://owl.english.purdue.edu/owl/reso
 
 <sup>1</sup> This is an example of how you can use footnotes to document research in your writing.  
 <sup>2</sup> Note that in Microsoft Word, the "Insert Footnote" icon is also displayed in the ribbon under "References."
-For more information, see Microsoft's documentation of the footnoting feature (https://support.office.com/en- us/article/Add-footnotes-and-endnotes-in-Word-61f3fb1a-4717-414c-9a8f-015a5f3ff4cb).
+For more information, see Microsoft's [documentation](https://support.office.com/en-us/article/Add-footnotes-and-endnotes-in-Word-61f3fb1a-4717-414c-9a8f-015a5f3ff4cb) of the footnoting feature.
