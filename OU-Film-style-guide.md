@@ -19,12 +19,12 @@ that this should only reflect the essay itself – i.e., you should exclude the 
 Unless otherwise indicated by your professor, papers that are submitted electronically should be saved as either a PDF or in Microsoft Word format (.doc, .docx). All files should be saved with a filename that indicates who the author is and what course the assignment is for: e.g. JaneDoeFLM2150FinalPaper.pdf or John Doe FLM 3200 Paper.docx.
 ## Citations
 The Chicago Manual of Style describes two different styles of citation: "Notes and Bibliography" and "Author/Date." In writing for Cinema Studies courses, we will employ the "Notes and Bibliography" style. When it comes time to place a citation into your paper, you should insert a superscript numeral into the text, accompanied
-by a separate note explaining the citation, as so.[^1]
+by a separate note explaining the citation, as so.<sup>1</sup>
 
 Papers written for OU Film courses should use footnotes (not endnotes) – i.e., notes should appear on the bottom of the page corresponding to their reference.
 ### Inserting References in a Word Processor
 The simplest way to insert a reference into your writing is using your word processor's reference system. In Microsoft Word and Google Docs, you will find an option for inserting a footnote under the "Insert" menu in the
-toolbar.[^2]
+toolbar.<sup>2</sup>
 
 ### Notes and Bibliographies
 Each time you reference a book/article in the notes, you should add a corresponding entry in your paper's bibliography, which should appear on its own page at the conclusion of your document. Note that bibliographic information is formatted differently depending on whether it is referenced in the notes or in the bibliography. For instance, Jon Lewis' book The New American Cinema would be referenced as so in a footnote:
@@ -41,6 +41,8 @@ Students may find it useful to consult Kate Turabian's _A Manual for Writers of 
 
 Purdue University's [Online Writing Lab](https://owl.english.purdue.edu/owl/resource/717/02/) (OWL) offers a variety of useful resources for writers, including a thorough overview of Chicago style referencing.
 
-[^1]This is an example of how you can use footnotes to document research in your writing.
-[^2]Note that in Microsoft Word, the "Insert Footnote" icon is also displayed in the ribbon under "References."
+## References
+
+<sup>1</sup> This is an example of how you can use footnotes to document research in your writing.  
+<sup>2</sup> Note that in Microsoft Word, the "Insert Footnote" icon is also displayed in the ribbon under "References."
 For more information, see Microsoft's documentation of the footnoting feature (https://support.office.com/en- us/article/Add-footnotes-and-endnotes-in-Word-61f3fb1a-4717-414c-9a8f-015a5f3ff4cb).
