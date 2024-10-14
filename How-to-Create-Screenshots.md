@@ -11,7 +11,6 @@ Windows keyboards feature a "Print Screen" key. When pressed, a copy of the imag
 
 ### Mac
 Hold down the keystroke to generate a screenshot at any time: Command (⌘) + Shift + 3. A screenshot will be saved to the desktop. (Alternatively, use the keystroke ⌘ + Shift + 4 to capture a specific area on the screen.)
-http://methods.brendankredell.com/index.php?title=How_to_Create_Screenshots
 
 ## VLC
 Here, we rely on VLC because it is:
